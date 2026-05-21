@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Junction</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav id="navbar">
+        <ul id="list">
+            <li id="box7"><a href="../index.html">Menu</a></li>
+            <li id="box7"><a href="../Page_2_About/index.html">About Us</a></li>
+            <li id="box7"><a href="../Page_3_Contact/careers.html">Careers</a></li>
+             <li id="box7"><a href="../Page_3_Contact/admin.html">Admin</a></li>
+        </ul>
+    </nav>
+  <header>
+    <h1>Spice Junction</h1>
+    <p class="tagline">Delicious food made with authentic spices</p>
+  </header>
+
+
+  <div class="filters">
+    <button class="filter-btn active" data-category="All">All</button>
+    <button class="filter-btn" data-category="Starters">Starters</button>
+    <button class="filter-btn" data-category="Main Course">Main Course</button>
+    <button class="filter-btn" data-category="Biryani">Biryani</button>
+    <button class="filter-btn" data-category="Desserts">Desserts</button>
+    <button class="filter-btn" data-category="Beverages">Beverages</button>
+  </div>
+
+  
+  <div id="menuContainer" class="menu-grid"></div>
+
+
+  <div id="cartBar" class="cart-bar">
+    <h3> Cart: <span id="cartCount">0</span> items</h3>
+    <h3>Total: ₹<span id="cartTotal">0</span></h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

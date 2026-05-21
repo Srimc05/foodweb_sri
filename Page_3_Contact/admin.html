@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Spice Junction</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loginSection">
+        <nav id="navbar">
+        <ul id="list">
+           <li id="box7"><a href="../index.html">Menu</a></li>
+            <li id="box7"><a href="../Page_2_About/index.html">About Us</a></li>
+            <li id="box7"><a href="../Page_3_Contact/careers.html">Careers</a></li>
+             <li id="box7"><a href="../Page_3_Contact/admin.html">Admin</a></li>
+        </ul>
+    </nav>
+        <h1>Admin Login</h1>
+        <div class="login-card">
+            <input type="email" id="adminEmail" placeholder="Email">
+            <input type="password" id="adminPassword" placeholder="Password">
+            <button id="loginButton">Login</button>
+            <p id="loginError"></p>
+        </div>
+    </div>
+
+    <div id="dashboardSection" style="display: none;">
+        <div class="dashboard-header">
+            <h1>Applications Dashboard</h1>
+            <button id="logoutButton">Logout</button>
+        </div>
+
+        <p id="loadingText">Loading applications...</p>
+        <p id="emptyText" style="display: none;">No applications received yet.</p>
+
+        <div class="tablewrap">
+            <table id="aptable" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Position</th>
+                        <th>Experience</th>
+                        <th>Reason</th>
+                        <th>Submitted At</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers</title>
+    <link rel="stylesheet" href="careers.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+     <nav id="navbar">
+        <ul id="list">
+            <li id="box7"><a href="../index.html">Menu</a></li>
+            <li id="box7"><a href="../Page_2_About/index.html">About Us</a></li>
+            <li id="box7"><a href="../Page_3_Contact/careers.html">Careers</a></li>
+             <li id="box7"><a href="../Page_3_Contact/admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <h1 id="carreer">Join Our Team at Spice Junction</h1>
+    <p id="tag">Build your career with one of Chennai's most loved restaurants.</p>
+
+    <div id="message"></div>
+
+    <div id="final">
+        <form id="form">
+            <div id="text4">
+                <label for="name" id="check">Full Name:</label>
+                <input type="text" id="name" name="name">
+            </div>
+            <p class="error" id="nameError"></p>
+
+            <div id="text4">
+                <label for="email" id="check">Email Address:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            <p class="error" id="emailError"></p>
+
+            <div id="text4">
+                <label for="phonenumber" id="check">Phone Number:</label>
+                <input type="tel" id="phonenumber" name="phonenumber">
+            </div>
+            <p class="error" id="phonenumberError"></p>
+
+            <div id="text4">
+                <label for="position" id="check">Position Applying For:</label>
+                <select id="position" name="position">
+                    <option value="">Select Position</option>
+                    <option value="Chef">Chef</option>
+                    <option value="Waiter">Waiter</option>
+                    <option value="Manager">Manager</option>
+                    <option value="Delivery">Delivery</option>
+                    <option value="Cashier">Cashier</option>
+                </select>
+            </div>
+            <p class="error" id="positionError"></p>
+
+            <div id="text4">
+                <label for="experience" id="check">Experience:</label>
+                <input type="number" id="experience" name="experience" min="0">
+            </div>
+            <p class="error" id="experienceError"></p>
+
+            <div id="text4 textarea-wrap">
+                <label for="whyshould" id="check">Why Should We Hire You?</label>
+                <textarea id="whyshould" name="whyshould" rows="5"></textarea>
+            </div>
+            <p class="error" id="whyshouldError"></p>
+
+            <button type="submit" id="textbtn">Submit Application</button>
+        </form>
+    </div>
+
+    <script type="module" src="careers.js"></script>
+</body>
+</html>
